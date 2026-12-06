@@ -1,5 +1,6 @@
-#include <stdio.h>
-#include <stdbool.h>
+// COS201 / CSC207 - Prime Number Checker (C++)
+#include <iostream>
+using namespace std;
 
 bool isPrime(int n) {
     if (n <= 1) return false;
@@ -13,11 +14,11 @@ bool isPrime(int n) {
 
 int main() {
     int num;
-    printf("Enter a number: ");
-    scanf("%d", &num);
+    cout << "Enter a number: ";
+    cin >> num;
     if (isPrime(num))
-        printf("%d is a PRIME number.\n", num);
+        cout << num << " is a PRIME number." << endl;
     else
-        printf("%d is NOT a prime number.\n", num);
+        cout << num << " is NOT a prime number." << endl;
     return 0;
 }
